@@ -46,7 +46,7 @@
 
     <!-- Test dependencies versions -->
     <testcontainer.version>2.0.5</testcontainer.version>
-    <instancio.version>6.2.1</instancio.version>
+    <instancio.version>6.2.2</instancio.version>
     <kryo.version>5.7.1</kryo.version>
 
     <!-- Plugins versions -->
